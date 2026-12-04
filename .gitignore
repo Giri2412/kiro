@@ -1,0 +1,10 @@
+# Dependencies (none currently, but future-proof)
+node_modules/
+.DS_Store
+*.log
+dist/
+.env
+.env.*
+
+# IMPORTANT: Do NOT ignore .kiro — required for Kiroween eligibility
+# .kiro/   ← deliberately absent
