@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Haunt Check on Save",
+      "description": "When any source file is saved, remind the agent to preserve the haunted tone and CRT invariants",
+      "trigger": "PostFileSave",
+      "matcher": "\\.(html|css|js|md)$",
+      "action": {
+        "type": "askAgent",
+        "prompt": "A file was just saved. Quickly verify: (1) does any new user-facing text still follow the halloween.md voice rules? (2) are scanlines / vignette / phosphor still intact if this was a visual change? (3) if a new spirit was added, does it have name + greet + reply? Report only problems; stay silent if everything is fine."
+      },
+      "timeout": 45
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "phantom-spirits": {
+      "command": "node",
+      "args": ["./scripts/phantom-mcp-server.js"],
+      "disabled": true,
+      "autoApprove": ["list_spirits", "summon"],
+      "env": {}
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."],
+      "disabled": true,
+      "autoApprove": []
+    }
+  }
+}
